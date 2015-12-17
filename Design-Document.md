@@ -17,6 +17,9 @@ We propose a web application for the creation/sharing of mad-lib templates and c
   - Players select a word in sequence (1 > 2 > 3 > 1 > 2 > 3 etc.)
   - End screen displays sentences in sequence to every player simultaneously. Hilarity ensues. Perhaps basic chat is required here? Share script to facebook/twitter.
 
+- Anonymous script reading
+  - Should allow finished scripts to be viewed by the public. Include share and binary rating on scripts.
+
 - Account
   - Your Scripts - list of your scripts.
   - Your templates - list of your templates.
@@ -25,7 +28,7 @@ We propose a web application for the creation/sharing of mad-lib templates and c
 - Script CRUD
   - Create script accessed from global nav
   - Edit script provides same interface (can't think of any reason for them to differ)
-  - Delete script via script list
+  - Delete script via script list (perhaps also via edit script page)
 
 - Notes:
   - Game end screen - Due to the nature of mad libs, there are two main emotions that result from the process. There's "giddy with laughter" and general disappointment (accompanied with an awkward silence compounding the initial disappointment). People happy with the experience will play again. The latter response can lead to negative relationships with the app (through no direct fault of our own). Perhaps a delighting feature here could help smooth over disappointing outcomes. Something like a collaborative canvas would allow players to use the coincidental word associations that have humourous potential, but not in the context of the script. Solving the problem of the mad lib disappointing outcome sets this web application apart from others.
