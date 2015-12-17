@@ -28,7 +28,7 @@ We propose a web application for the creation/sharing of mad-lib templates and c
   - Delete script via script list
 
 - Notes:
-  - Game end screen - Due to the nature of mad libs, there are two main emotions that result from the process. There's "giddy with laughter" and general disappointment (accompanied with an awkward silence compounding the initial disappointment). People happy with the experience will play again. The latter response can lead to negative relationships with the app (through no direct fault of our own). Perhaps a delighting feature here could help smooth over disappointing outcomes. Solving the problem of the mad lib disappointing outcome stands this web application apart from others. Something like a collaborative canvas would allow players to use the coincidental word associations that have humourous potential, but not in the context of the script.
+  - Game end screen - Due to the nature of mad libs, there are two main emotions that result from the process. There's "giddy with laughter" and general disappointment (accompanied with an awkward silence compounding the initial disappointment). People happy with the experience will play again. The latter response can lead to negative relationships with the app (through no direct fault of our own). Perhaps a delighting feature here could help smooth over disappointing outcomes. Something like a collaborative canvas would allow players to use the coincidental word associations that have humourous potential, but not in the context of the script. Solving the problem of the mad lib disappointing outcome sets this web application apart from others.
 
 ### Architecture:
 **Front-End:**
