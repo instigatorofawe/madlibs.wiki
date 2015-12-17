@@ -17,6 +17,17 @@ We propose a web application for the creation/sharing of mad-lib templates and c
   - Players select a word in sequence (1 > 2 > 3 > 1 > 2 > 3 etc.)
   - End screen displays sentences in sequence to every player simultaneously. Hilarity ensues. Perhaps basic chat is required here.
 
+- Account
+  - Your Scripts - list of your scripts.
+  - Your templates - list of your templates.
+  - Your details - name, display name?, email
+  - 
+
+- Script CRUD
+  - Create script accessed from global nav
+  - Edit script provides same interface (can't think of any reason for them to differ)
+  - Delete script via script list
+
 ### Architecture:
 **Front-End:**
 Web browser application, React.js
