@@ -18,7 +18,7 @@ We propose a web application for the creation/sharing of mad-lib templates and c
   - End screen displays sentences in sequence to every player simultaneously. Hilarity ensues. Perhaps basic chat is required here? Share script to facebook/twitter.
 
 - Anonymous script reading
-  - Should allow finished scripts to be viewed by the public. Include share and binary rating on scripts.
+  - Should allow finished scripts to be viewed by the public. Include share and binary rating on scripts. Suggested rating noun would be love (love heart icon).
 
 - Account
   - Your Scripts - list of your scripts.
