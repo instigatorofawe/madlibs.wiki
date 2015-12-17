@@ -5,6 +5,7 @@ We propose a web application for the creation/sharing of mad-lib templates and c
 * Users create & store/retrieve mad-lib templates.
 * Users create instances of mab-libs from existing templates, and fill in the blanks.
 * Users can allow other users to edit their instances/collaborate(?).
+* Device agnostic
 
 ### Use-Cases:
 
