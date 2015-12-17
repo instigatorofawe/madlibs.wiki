@@ -15,7 +15,7 @@ We propose a web application for the creation/sharing of mad-lib templates and c
 - Game progression
   - Invite players (link) -> display dynamic list of players in session -> GO button
   - Players select a word in sequence (1 > 2 > 3 > 1 > 2 > 3 etc.)
-  - End screen displays sentences in sequence to every player simultaneously. Hilarity ensues. Perhaps basic chat is required here?
+  - End screen displays sentences in sequence to every player simultaneously. Hilarity ensues. Perhaps basic chat is required here? Share script to facebook/twitter.
 
 - Account
   - Your Scripts - list of your scripts.
