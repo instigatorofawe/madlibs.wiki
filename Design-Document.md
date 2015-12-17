@@ -1,11 +1,13 @@
 ### Vision Statement:
+We propose a web application for 
 
 ### Feature List:
+* Create & store/retrieve mad-lib templates.
 
 ### Use-Cases:
 
 ### UI Sketches:
-
+[TODO]
 
 ### Architecture:
 **Front-End:**
