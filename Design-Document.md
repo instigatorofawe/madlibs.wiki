@@ -10,7 +10,12 @@ We propose a web application for the creation/sharing of mad-lib templates and c
 ### Use-Cases:
 
 ### UI Sketches:
-[TODO]
+- Homepage - throw the user straight into a session. Upon selecting script, take to game screen
+
+- Game progression
+  - Invite players -> dynamic list of players in session -> GO
+  - Players select a word in sequence (1 > 2 > 3 > 1 > 2 > 3 etc.)
+  - End screen displays sentences in sequence to every player simultaneously. Hilarity ensues. Perhaps basic chat is required here.
 
 ### Architecture:
 **Front-End:**
