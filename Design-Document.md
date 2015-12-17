@@ -20,7 +20,7 @@ We propose a web application for the creation/sharing of mad-lib templates and c
 - Account
   - Your Scripts - list of your scripts.
   - Your templates - list of your templates.
-  - Your details - name, display name?, email
+  - Your details - name, display name?, email, date of birth, sexual preference, SSN
   - 
 
 - Script CRUD
