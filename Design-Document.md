@@ -1,5 +1,5 @@
 ### Vision Statement:
-We propose a web application for the creation/sharing of mad-lib templates and completions.
+We propose a web application for the creation/sharing of mad-lib templates and completions. The interface should be intuitive and delight the user, fostering a positive relationship with users to encourage sharing. The goal is to become the "go-to" place for madlib enthusiasts.
 
 ### Feature List:
 * Users create & store/retrieve mad-lib templates.
