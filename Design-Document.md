@@ -15,7 +15,7 @@ We propose a web application for the creation/sharing of mad-lib templates and c
 - Game progression
   - Invite players (link) -> display dynamic list of players in session -> GO button
   - Players select a word in sequence (1 > 2 > 3 > 1 > 2 > 3 etc.)
-  - End screen displays sentences in sequence to every player simultaneously. Hilarity ensues. Perhaps basic chat is required here? Share script to facebook/twitter.
+  - End screen displays sentences in sequence to every player simultaneously. Hilarity ensues. Perhaps basic chat is required here? Let's people type LOL when something funny happens. Reducing chat to a simple LOL button would technically suffice but would make the user aware of their lack of creativity. Share script to facebook/twitter.
 
 - Anonymous script reading
   - Should allow finished scripts to be viewed by the public. Include share and binary rating on scripts. Suggested rating noun would be love (love heart icon).
