@@ -2,10 +2,11 @@
 We propose a web application for the creation/sharing of mad-lib templates and completions. The interface should be intuitive and delight the user, fostering a positive relationship with users to encourage sharing. The goal is to become the "go-to" place for mad lib enthusiasts.
 
 ### Feature List:
-* Users create & store/retrieve mad-lib templates.
-* Users create instances of mad libs from existing templates, and fill in the blanks.
-* Users can allow other users to edit their instances/collaborate(?).
-* Device agnostic
+* Players create & store/retrieve mad-lib templates.
+* Players create instances of mad libs from existing templates, and fill in the blanks.
+* Players join a room and take turns to select words for a template.
+* Chat persisting through game session.
+* Device agnostic.
 
 ### Use-Cases:
 
