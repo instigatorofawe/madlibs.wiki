@@ -1,9 +1,9 @@
 ### Vision Statement:
-We propose a web application for the creation/sharing of mad-lib templates and completions. The interface should be intuitive and delight the user, fostering a positive relationship with users to encourage sharing. The goal is to become the "go-to" place for madlib enthusiasts.
+We propose a web application for the creation/sharing of mad-lib templates and completions. The interface should be intuitive and delight the user, fostering a positive relationship with users to encourage sharing. The goal is to become the "go-to" place for mad lib enthusiasts.
 
 ### Feature List:
 * Users create & store/retrieve mad-lib templates.
-* Users create instances of mab-libs from existing templates, and fill in the blanks.
+* Users create instances of mad libs from existing templates, and fill in the blanks.
 * Users can allow other users to edit their instances/collaborate(?).
 * Device agnostic
 
@@ -13,19 +13,22 @@ We propose a web application for the creation/sharing of mad-lib templates and c
 - Homepage - throw the user straight into a session. Upon selecting script, take to game screen
 
 - Game progression
-  - Invite players -> dynamic list of players in session -> GO
+  - Invite players (link) -> display dynamic list of players in session -> GO button
   - Players select a word in sequence (1 > 2 > 3 > 1 > 2 > 3 etc.)
-  - End screen displays sentences in sequence to every player simultaneously. Hilarity ensues. Perhaps basic chat is required here.
+  - End screen displays sentences in sequence to every player simultaneously. Hilarity ensues. Perhaps basic chat is required here?
 
 - Account
   - Your Scripts - list of your scripts.
   - Your templates - list of your templates.
-  - Your details - name, display name?, email, date of birth, sexual preference, SSN
+  - Your details - name, display name?, email, date of birth, SSN, sexual preference
 
 - Script CRUD
   - Create script accessed from global nav
   - Edit script provides same interface (can't think of any reason for them to differ)
   - Delete script via script list
+
+- Notes:
+  - Game end screen - Due to the nature of mad libs, there are two main emotions that result from the process. There's "giddy with laughter" and general disappointment (accompanied with an awkward silence compounding the initial disappointment). People happy with the experience will play again. The latter response can lead to negative relationships with the app (through no direct fault of our own). Perhaps a delighting feature here could help smooth over disappointing outcomes. Solving the problem of the mad lib disappointing outcome stands this web application apart from others. Something like a collaborative canvas would allow players to use the coincidental word associations that have humourous potential, but not in the context of the script.
 
 ### Architecture:
 **Front-End:**
