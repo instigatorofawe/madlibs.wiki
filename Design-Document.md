@@ -35,10 +35,6 @@ We propose a web application for the creation/sharing of mad-lib templates and c
 - Notes:
   - Game end screen - Due to the nature of mad libs, there are two main emotions that result from the process. There's "giddy with laughter" and general disappointment (accompanied with an awkward silence compounding the initial disappointment). People happy with the experience will play again. The latter response can lead to negative relationships with the app (through no direct fault of our own). Perhaps a delighting feature here could help smooth over disappointing outcomes. Something like a collaborative canvas would allow players to use the coincidental word associations that have humourous potential, but not in the context of the script. Solving the problem of the mad lib disappointing outcome sets this web application apart from others.
 
-- Additional Notes:
-  - Rolling join of session
-  - 
-
 
 ### Architecture:
 **Front-End:**
