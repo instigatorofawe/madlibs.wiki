@@ -15,7 +15,7 @@ We propose a web application for the creation/sharing of mad-lib templates and c
 - Homepage - throw the user straight into a session. Upon selecting script, take to game screen
 
 - Game progression
-  - Invite players (link) -> display dynamic list of players in session -> GO button
+  - Invite players (link) -> game creator waits for players to connect -> anonymous players specify name
   - Players select a word in sequence (1 > 2 > 3 > 1 > 2 > 3 etc.)
   - End screen displays sentences in sequence to every player simultaneously. Hilarity ensues. Perhaps basic chat is required here? Let's people type LOL when something funny happens. Reducing chat to a simple LOL button would technically suffice but would make the user aware of their lack of creativity. Share script to facebook/twitter. Upvote template.
 
@@ -25,7 +25,7 @@ We propose a web application for the creation/sharing of mad-lib templates and c
 - Account
   - Your Scripts - list of your scripts.
   - Your templates - list of your templates.
-  - Your details - name, display name?, email, date of birth, SSN, sexual preference
+  - Your details - display name, email
 
 - Script CRUD
   - Create script accessed from global nav
