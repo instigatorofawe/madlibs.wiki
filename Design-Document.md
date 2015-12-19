@@ -4,7 +4,8 @@ We propose a web application for the creation/sharing of mad-lib templates and c
 ### Feature List:
 * Players create & store/retrieve mad-lib templates.
 * Players create instances of mad libs from existing templates, and fill in the blanks.
-* Players join a room and take turns to select words for a template.
+* Players join a room via URL and take turns to select words for a template.
+* Players can join at any time during the game (rolling session join). Players can be play without being registered.
 * Chat persisting through game session.
 * Device agnostic.
 
